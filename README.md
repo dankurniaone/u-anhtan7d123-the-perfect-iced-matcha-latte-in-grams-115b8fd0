@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [The Perfect Iced Matcha Latte in Grams](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0).
 
-`main.py` writes a short iced matcha latte recipe to `entry.txt` in the output directory. Every quantity is in grams: 4g ceremonial matcha whisked with 60g water at 80°C and 10g honey, poured over 150g cold whole milk and 100g ice so it layers before you stir.
+`main.py` writes a short iced matcha latte recipe to `entry.txt` in the output directory. Every quantity is in grams: 4g sifted ceremonial matcha worked into a paste with 20g of 60g water at 75°C, whisked with the rest and 10g sugar so the sugar dissolves warm, then poured slowly over 120g ice and 180g cold whole milk so it layers before you stir. The ratio is 1:15:45 matcha to water to milk.
 
 Run it with:
 
